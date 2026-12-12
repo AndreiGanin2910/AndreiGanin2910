@@ -1,91 +1,83 @@
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/profile-header-light.svg">
-  <img src="assets/profile-header-dark.svg" width="100%" alt="Андрей Ганин — Machine Learning">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AndreiGanin2910/AndreiGanin2910/main/assets/profile-header-dark.svg">
+  <img src="https://raw.githubusercontent.com/AndreiGanin2910/AndreiGanin2910/main/assets/profile-header-light.svg" width="100%" alt="Андрей Ганин — Machine Learning Engineer · Competitive ML и Deep Learning">
 </picture>
 
-# Привет, я Андрей
+**[Портфолио ↗](https://andreiganin2910.github.io/)**　·　[Telegram](https://t.me/Andrei_diffurs)　·　[Kaggle](https://www.kaggle.com/qwertyyyy769492)　·　[Email](mailto:andreiganin09@gmail.com)
 
-Три года занимаюсь машинным обучением: участвую в соревнованиях, хакатонах и разрабатываю собственные проекты. Работаю с рекомендательными системами, табличными данными, CV, NLP и аудио.
+Привет! Я Андрей. Три года занимаюсь машинным обучением. Строю рекомендательные системы, работаю с изображениями и табличными данными. **Открыт к стажировкам и проектам в ML.**
 
-Мне интересно не только улучшать метрику, но и разбираться, **почему работает решение**: как устроены данные, что проверяет валидация и как запустить готовую модель.
+Люблю аналитику и бизнес-задачи. Допустим, модель предсказала, кто из клиентов уйдёт. Кому предложить скидку? Кто остался бы и без неё? И окупится ли эта затея? Интерес к таким вопросам привёл меня на олимпиаду по анализу данных **DANO** и бизнес-олимпиаду **«Дедлайн»**.
 
-**Открыт к стажировкам и проектам в ML.**
+## Избранные проекты
 
-[Портфолио ↗](https://andreiganin2910.github.io/) · [Kaggle](https://www.kaggle.com/qwertyyyy769492) · [Telegram](https://t.me/Andrei_diffurs) · [Email](mailto:andreiganin09@gmail.com)
+### [Всероссийская олимпиада по ИИ 2026 ↗](https://github.com/AndreiGanin2910/Vseross-AI-2026-2stage-Top-1) · 1-е место на втором этапе
 
-## 🧩 Избранные проекты
+Дообучил DAT-2 для четырёхкратного повышения разрешения изображений. Для обнаружения торнадо объединил предсказания YOLO26s на соседних кадрах. В репозитории ещё две задачи по астрономии — планирование наблюдений и классификация переменных объектов.
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<sub>RecSys</sub>
-<h3><a href="https://github.com/AndreiGanin2910/Hackathon-by-pages-2-place-RecSys">Рекомендации книг ↗</a></h3>
-<p>Коллаборативные модели и текстовые признаки, ранжирование CatBoost и перестановка рекомендаций с учётом жанрового разнообразия. Обучение и проверка на временных окнах.</p>
-<p><b>2-е место из 300 команд</b></p>
-<p><code>ALS / BPR</code> · <code>Learning-to-rank</code> · <code>Reranking</code></p>
-</td>
-<td width="50%" valign="top">
-<sub>RecSys · Semantic models</sub>
-<h3><a href="https://github.com/AndreiGanin2910/University-Course-RecSys-top15">Рекомендации университетских курсов ↗</a></h3>
-<p>История студента и семантика курсов: E5, обучаемая совместимость и ансамбль бустингов. Отдельные подходы для новых курсов и студентов без истории.</p>
-<p><b>pNDCG@5 · 0.4528070</b></p>
-<p><code>E5</code> · <code>Cold start</code> · <code>Cross-fitting</code></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<sub>Audio · RuCode / МТС</sub>
-<h3><a href="https://github.com/AndreiGanin2910/Rucode-2026-Top_6-Task-C">Обнаружение синтезированной речи ↗</a></h3>
-<p>Акустические и фазовые признаки вместе с представлениями wav2vec2. Проверка на отложенных дикторах и типах атак; код обучения, инференса и готовые веса.</p>
-<p><b>Public score · 99.20</b></p>
-<p><code>wav2vec2</code> · <code>Signal processing</code> · <code>SVM / LightGBM</code></p>
-</td>
-<td width="50%" valign="top">
-<sub>Tabular ML · Data Fusion</sub>
-<h3><a href="https://github.com/AndreiGanin2910/Data-Fusion-top-60">Прогноз интереса к банковским продуктам ↗</a></h3>
-<p>41 целевая переменная и миллион клиентов. Бустинги и нейросетевые модели, OOF-признаки и отдельная смесь прогнозов для каждого продукта.</p>
-<p><b>Private ROC-AUC · 0.845 / Top-60</b></p>
-<p><code>TabM</code> · <code>Denoising Autoencoder</code> · <code>OOF blending</code></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<sub>NLP · FAIO / Отбор</sub>
-<h3><a href="https://github.com/AndreiGanin2910/FAIO-2026">FAIO — NLP-решения отбора ↗</a></h3>
-<p>Два решения отборочного этапа: определение автора оценки перевода с COMET-признаками и восстановление текстовой формы через RuBERT с ограничениями BIO-разметки.</p>
-<p><b>Две задачи отборочного этапа</b></p>
-<p><code>COMET</code> · <code>RuBERT</code> · <code>BIO / Viterbi</code></p>
-</td>
-<td width="50%" valign="top">
-<sub>Data engineering · Analytics</sub>
-<h3><a href="https://github.com/AndreiGanin2910/Market-Microstructure-Analyzer">Микроструктура рынка Bybit ↗</a></h3>
-<p>Сбор сделок и стакана через API, расчёт спреда, ликвидности и дисбаланса объёмов. Графики и автоматический отчёт в одном инструменте.</p>
-<p><b>Сбор данных → анализ → отчёт</b></p>
-<p><code>API / asyncio</code> · <code>Pandas</code> · <code>Plotly</code></p>
-</td>
-</tr>
-</table>
+`DAT-2` `YOLO26s` `CatBoost` `Monte Carlo`
 
-## 🏅 Соревнования и достижения
+### [«По страницам» ↗](https://github.com/AndreiGanin2910/Hackathon-by-pages-2-place-RecSys) · 2-е место из 300 команд
+
+Как рекомендовать книги и сохранить разнообразие жанров? Собрал кандидатов из шести моделей коллаборативной фильтрации, добавил текстовые признаки и обучил CatBoostRanker на временных срезах. При финальной перестановке книг учёл жанры.
+
+`ALS` `BPR` `Item2Vec` `CatBoostRanker`
+
+### [Avito ML Cup 2026 ↗](https://github.com/AndreiGanin2910/Avito-ML-Cup-2026-RecSys) · NDCG 0,3814
+
+Transformer сопоставляет объявления с историей пользователя (до 256 событий). Для пользователей без истории ленту ранжирует LightGBM. Один из компонентов ансамбля использует последующие показы, поэтому решение рассчитано на пакетную обработку.
+
+`Transformer` `Cross-attention` `LightGBM` `OOF`
+
+### [Data Fusion 2026 ↗](https://github.com/AndreiGanin2910/Data-Fusion-top-60) · топ-60, Private ROC-AUC 0,845
+
+Оценивал интерес миллиона клиентов к 41 банковскому продукту. Для каждого продукта отдельно подбирал, как объединить прогнозы бустингов и нейросетей.
+
+`LightGBM` `CatBoost` `PyTorch` `TabM`
+
+### [RuCode × МТС ↗](https://github.com/AndreiGanin2910/Rucode-2026-Top_6-Task-C) · Public score 99,20
+
+Для обнаружения синтезированной речи объединил акустические и фазовые признаки с представлениями wav2vec 2.0. Проверил модели на дикторах и способах синтеза, которых не было в обучающей выборке. Опубликовал код и веса.
+
+`wav2vec 2.0` `SVM` `LightGBM`
+
+### [Рекомендации университетских курсов ↗](https://github.com/AndreiGanin2910/University-Course-RecSys-top15) · pNDCG@5 0,452807
+
+Сопоставил историю выбора студента с описаниями курсов через эмбеддинги E5. Для новых курсов без истории записей использовал содержание программы и добавления в избранное.
+
+`E5` `Ridge` `CatBoost` `Cross-fitting`
+
+<details>
+<summary><b>Ещё четыре проекта</b> · NLP, рекомендации, аудио и аналитика</summary>
+
+- [FAIO 2026 — отборочный этап](https://github.com/AndreiGanin2910/FAIO-2026) · определение автора оценки перевода и восстановление письменной формы текста с COMET и RuBERT.
+- [Всероссийская олимпиада по ИИ 2025](https://github.com/AndreiGanin2910/Vseross-AI-2025) · пять решений для аудио, текстов, изображений и таблиц.
+- [Командная задача НТО 2025](https://github.com/AndreiGanin2910/NTO-ai-2025-komand_task) · персональная подборка из 20 книг с ALS и CatBoost Ranker.
+- [Анализ рынка Bybit](https://github.com/AndreiGanin2910/Market-Microstructure-Analyzer) · сбор сделок и биржевого стакана, семь графиков и автоматический отчёт.
+
+</details>
+
+## Соревнования и достижения
 
 | Соревнование | Результат |
 | :--- | :--- |
-| [FAIO · Международная олимпиада по ИИ и ML](https://faio.kz/) | **Серебряная медаль · Top-10** |
-| Хакатон по рекомендательным системам | **2-е место из 300 команд** |
+| Всероссийская олимпиада по искусственному интеллекту 2026 · II уровень РСОШ | **1-е место на втором этапе** |
+| [FAIO 2026](https://faio.kz/) · Международная олимпиада по ИИ и ML | **Серебро · топ-10 команд финала** |
+| Хакатон по рекомендательным системам «По страницам» | **2-е место из 300 команд** |
+| Kaggle · CAFA 6 Protein Function Prediction | **Бронза · 115-е место из 2 259** |
 | НТО · Искусственный интеллект | **Призёр** |
-| Всероссийская олимпиада по ИИ | **Финалист · Top-50 России** |
-| Kaggle · CAFA 6 Protein Function Prediction | **Бронзовая медаль · 115 / 2259** |
+| Всероссийская олимпиада по искусственному интеллекту 2025 | **35-е место в финале** |
+| Data Fusion Contest 2026 | **Топ-60** |
 
-## ⚙️ Стек и методы
+## Стек и методы
 
 | Направление | Инструменты и методы |
 | :--- | :--- |
-| Рекомендательные системы | ALS, BPR, learning-to-rank, семантические представления, cold start, reranking |
-| Табличный ML | CatBoost, LightGBM, TabM, feature engineering, дисбаланс классов |
-| Computer Vision | PyTorch, YOLO, SigLIP, image embeddings, мультимодальные признаки |
-| NLP | Transformers, RuBERT, E5, COMET, fine-tuning, token classification |
-| Аудио | wav2vec2 / XLS-R, спектральные и фазовые признаки, обработка сигналов |
-| Валидация и ансамбли | Временные и групповые разбиения, OOF, cross-fitting, blending, анализ ошибок |
-| Разработка | Python, NumPy, Pandas, SciPy, scikit-learn, Git |
+| Рекомендательные системы | ALS, BPR, Item2Vec, learning-to-rank, Transformer, cold start, reranking |
+| Компьютерное зрение | PyTorch, YOLO26s, DAT-2, SigLIP, TTA |
+| Табличный ML | CatBoost, LightGBM, TabM, Optuna, отбор признаков |
+| NLP и аудио | RuBERT, E5, COMET, LLM, RAG, wav2vec 2.0, XLS-R |
+| Валидация | Временные и групповые разбиения, OOF, cross-fitting, анализ ошибок |
+| Разработка | Python, SQL, NumPy, pandas, Polars, scikit-learn, Git, Docker, FastAPI |
 
-Помимо ML — тренажёрный зал, волейбол и AI-конференции.
+[Посмотреть проекты на сайте →](https://andreiganin2910.github.io/#projects)　·　[Написать в Telegram ↗](https://t.me/Andrei_diffurs)
