@@ -22,7 +22,7 @@
 
 `ALS` `BPR` `Item2Vec` `CatBoostRanker`
 
-### [DANO · Зарплата ушла. Что остаётся? ↗](https://github.com/AndreiGanin2910/payroll_program_analysis) · топ-10 команд финала 2026/27
+### [DANO · Зарплата ушла. Что остаётся? ↗](https://github.com/AndreiGanin2910/Dano-2026-top-10) · топ-10 команд финала 2026/27
 
 С командой «Фанаты Иркутска» изучили, что происходит после прекращения зарплатных поступлений в Т-Банк. Из 4 290 клиентов, сохранивших больше половины прежнего числа сессий, **26,2% сократили траты как минимум вдвое**.
 
@@ -30,7 +30,7 @@
 
 `Python` `pandas` `Логистическая регрессия` `Бутстреп`
 
-[Модель и расчёты](https://github.com/AndreiGanin2910/payroll_program_analysis/blob/main/code/03_model.ipynb) · [Презентация](https://github.com/AndreiGanin2910/payroll_program_analysis/blob/main/DANO.pdf) · [Командный репозиторий](https://github.com/lve-qw/payroll_program_analysis)
+[Модель и расчёты](https://github.com/AndreiGanin2910/Dano-2026-top-10/blob/main/code/03_model.ipynb) · [Презентация](https://github.com/AndreiGanin2910/Dano-2026-top-10/blob/main/DANO.pdf) · [Командный репозиторий](https://github.com/lve-qw/payroll_program_analysis)
 
 ### [Avito ML Cup 2026 ↗](https://github.com/AndreiGanin2910/Avito-ML-Cup-2026-RecSys) · NDCG 0,3814
 
